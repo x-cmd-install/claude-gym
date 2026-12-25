@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1728474,
       "digest": "sha256:8a8702dad69ddba1de4126329a45b7cff27141e4e220a3a35268a732d698e7c7",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-02-26T05:51:51Z",
       "updated_at": "2026-02-26T05:51:51Z",
       "browser_download_url": "https://github.com/477-Studio/claude-gym/releases/download/v0.1.1/claude-gym_v0.1.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1791666,
       "digest": "sha256:f64cf8d27e7271289194ad829121718feaf056ec1ee22022cc96335fb534b161",
-      "download_count": 124,
+      "download_count": 126,
       "created_at": "2026-02-26T05:51:51Z",
       "updated_at": "2026-02-26T05:51:51Z",
       "browser_download_url": "https://github.com/477-Studio/claude-gym/releases/download/v0.1.1/claude-gym_v0.1.1_linux_amd64.tar.gz"
